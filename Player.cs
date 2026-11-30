@@ -10,7 +10,6 @@ public class Player
     public int Y { get; private set; }
     public int Health { get; private set; }
     public int Gold { get; private set; }
-    public int Steps { get; private set; }      // сколько шагов сделал игрок
     public Item Weapon { get; private set; }    // оружие в руках; null — оружия нет
     public Item Shield { get; private set; }    // надетая броня; null — брони нет
     public bool GodMode { get; private set; }   // режим бога (для отладки): урон не проходит
@@ -57,7 +56,6 @@ public class Player
     {
         X = x;
         Y = y;
-        Steps++;
     }
 
     // Игрок получает урон. Здоровье не опускается ниже 0.

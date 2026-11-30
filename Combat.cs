@@ -17,9 +17,7 @@ public static class Combat
     // Золото за монстра выдаётся один раз — когда монстр убит.
     public static string PlayerAttacks(Player player, Monster monster)
     {
-        int damage = player.Attack - monster.Armor;
-        if (damage < MinDamage)
-            damage = MinDamage;
+        int damage = Damage(player.Attack, monster.Armor);
         monster.TakeDamage(damage);
         DebugLog.Write(monster.Name + ": -" + damage + " HP, осталось " + monster.Health);
 
@@ -36,9 +34,7 @@ public static class Combat
     // Монстр бьёт игрока. Броня игрока уменьшает урон. Возвращает сообщение для игрока.
     public static string MonsterAttacks(Monster monster, Player player)
     {
-        int damage = monster.Attack - player.Armor;
-        if (damage < 0)
-            damage = 0;
+        int damage = Damage(monster.Attack, player.Armor);
         player.TakeDamage(damage);
         DebugLog.Write("игрок: -" + damage + " HP, осталось " + player.Health);
         return monster.Name + " бьёт вас (-" + damage + ").";

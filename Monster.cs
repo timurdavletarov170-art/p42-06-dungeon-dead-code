@@ -8,11 +8,10 @@ public class Monster
     public int Attack { get; }
     public int Armor { get; }                   // броня уменьшает урон от удара игрока
     public int Reward { get; }                  // сколько золота получает игрок за победу
-    public int Speed { get; }                   // сколько клеток монстр проходит за ход
     public int X { get; }
     public int Y { get; }
 
-    public Monster(string name, char symbol, int health, int attack, int armor, int reward, int speed, int x, int y)
+    public Monster(string name, char symbol, int health, int attack, int armor, int reward, int x, int y)
     {
         Name = name;
         Symbol = symbol;
@@ -20,7 +19,6 @@ public class Monster
         Attack = attack;
         Armor = armor;
         Reward = reward;
-        Speed = speed;
         X = x;
         Y = y;
     }

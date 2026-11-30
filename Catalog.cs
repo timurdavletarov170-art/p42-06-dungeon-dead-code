@@ -34,25 +34,25 @@ public static class Catalog
         return new Item("Ключ", Item.Key, 0, 0);
     }
 
-    // ----- Монстры: название, символ на карте, здоровье, атака, броня, награда, скорость, клетка (x, y) -----
+    // ----- Монстры: название, символ на карте, здоровье, атака, броня, награда, клетка (x, y) -----
 
     public static Monster Rat(int x, int y)
     {
-        return new Monster("Крыса", 'r', 6, 2, 0, 4, 2, x, y);
+        return new Monster("Крыса", 'r', 6, 2, 0, 4, x, y);
     }
 
     public static Monster Goblin(int x, int y)
     {
-        return new Monster("Гоблин", 'g', 9, 3, 0, 8, 1, x, y);
+        return new Monster("Гоблин", 'g', 9, 3, 0, 8, x, y);
     }
 
     public static Monster Skeleton(int x, int y)
     {
-        return new Monster("Скелет", 's', 12, 4, 2, 10, 1, x, y);
+        return new Monster("Скелет", 's', 12, 4, 2, 10, x, y);
     }
 
     public static Monster Troll(int x, int y)
     {
-        return new Monster("Тролль", 'T', 18, 5, 1, 12, 1, x, y);
+        return new Monster("Тролль", 'T', 18, 5, 1, 12, x, y);
     }
 }

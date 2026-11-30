@@ -10,7 +10,6 @@ public class Game
     public Shop Shop { get; }
     public int Turn { get; private set; }       // сколько ходов сделано
     public bool IsWon { get; private set; }     // игрок дошёл до выхода
-    public string LastCommand { get; private set; } // последняя команда игрока
 
     // Игра закончена: победа или игрок погиб.
     public bool IsOver => IsWon || !Player.IsAlive;
@@ -36,7 +35,6 @@ public class Game
         DebugLog.Write("команда: " + line);
         string word = Commands.Word(line);
         int number = Commands.Number(line);
-        LastCommand = line;
         string message;
 
         switch (word)

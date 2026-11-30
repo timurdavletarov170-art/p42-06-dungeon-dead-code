@@ -160,10 +160,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что удалили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Мёртвый код | OldRenderer.cs, GameMap.cs, Inventory.cs, Shop.cs | Удалены класс OldRenderer, GameMap.CountWalls, Inventory.Swap и Shop.CheapestPrice |
-| 2. Неиспользуемые данные | | |
-| 3. Одна формула урона | | |
-
+| 1. Мёртвый код | OldRenderer.cs, GameMap.cs, Inventory.cs, Shop.cs | Удалены класс OldRenderer, методы GameMap.CountWalls, Inventory.Swap и Shop.CheapestPrice |
+| 2. Неиспользуемые данные | Monster.cs, Catalog.cs, Player.cs, Game.cs | Удалены свойства Monster.Speed, Player.Steps, Game.LastCommand, параметр speed у конструктора Monster и лишние числа в Catalog |
+| 3. Одна формула урона | Combat.cs | Дубли формулы урона в PlayerAttacks и MonsterAttacks заменены на вызов Combat.Damage |
 ## Как выполнить
 
 1. Один человек из команды нажимает **Fork** (вверху справа) и добавляет напарника: Settings → Collaborators → Add people.
