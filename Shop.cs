@@ -19,17 +19,7 @@ public class Shop
         return _goods[index];
     }
 
-    // Самая низкая цена среди товаров.
-    public int CheapestPrice()
-    {
-        int min = _goods[0].Price;
-        for (int i = 1; i < _goods.Length; i++)
-        {
-            if (_goods[i].Price < min)
-                min = _goods[i].Price;
-        }
-        return min;
-    }
+  
 
     // Игрок покупает товар с номером number (номера с 1, как в списке товаров).
     // Возвращает сообщение для игрока.

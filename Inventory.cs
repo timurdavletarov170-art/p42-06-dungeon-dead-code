@@ -45,13 +45,7 @@ public class Inventory
         return removed;
     }
 
-    // Меняет местами два предмета в сумке.
-    public void Swap(int a, int b)
-    {
-        Item temp = _items[a];
-        _items[a] = _items[b];
-        _items[b] = temp;
-    }
+    
 
     // Есть ли в сумке предмет такого вида (Item.Potion, Item.Weapon, Item.Armor или Item.Key).
     public bool Has(string kind)

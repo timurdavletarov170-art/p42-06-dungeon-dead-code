@@ -57,18 +57,5 @@ public class GameMap
         return IsInside(x, y) && TileAt(x, y) == TrapTile;
     }
 
-    // Сколько клеток карты — стены.
-    public int CountWalls()
-    {
-        int count = 0;
-        for (int y = 0; y < Height; y++)
-        {
-            for (int x = 0; x < Width; x++)
-            {
-                if (TileAt(x, y) == WallTile)
-                    count++;
-            }
-        }
-        return count;
-    }
+   
 }
